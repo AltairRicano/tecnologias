@@ -1,0 +1,15 @@
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/composite_vane.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/composite_vane.AssemblyInfoInputs.cache
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/composite_vane.AssemblyInfo.cs
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/composite_vane.csproj.CoreCompileInputs.cache
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/composite_vane.sourcelink.json
+/mnt/wolf/codigo/tecnologias/composite_vane/bin/Debug/net8.0/composite_vane
+/mnt/wolf/codigo/tecnologias/composite_vane/bin/Debug/net8.0/composite_vane.deps.json
+/mnt/wolf/codigo/tecnologias/composite_vane/bin/Debug/net8.0/composite_vane.runtimeconfig.json
+/mnt/wolf/codigo/tecnologias/composite_vane/bin/Debug/net8.0/composite_vane.dll
+/mnt/wolf/codigo/tecnologias/composite_vane/bin/Debug/net8.0/composite_vane.pdb
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/composite_vane.dll
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/refint/composite_vane.dll
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/composite_vane.pdb
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/composite_vane.genruntimeconfig.cache
+/mnt/wolf/codigo/tecnologias/composite_vane/obj/Debug/net8.0/ref/composite_vane.dll
